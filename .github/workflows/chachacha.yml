@@ -17,7 +17,7 @@ jobs:
           host: 45.33.117.205
           key: ${{ secrets.CHACHACHA_VM_PRIVATE_KEY }}
           passphrase: ${{ secrets.CHACHACHA_VM_PASSWORD }}
-          source: ".github/workflows/chachacha.sh"
+          source: "scripts/parachain"
           target: "/home/ci"
           username: ci
 
@@ -27,5 +27,5 @@ jobs:
           host: 45.33.117.205
           key: ${{ secrets.CHACHACHA_VM_PRIVATE_KEY }}
           passphrase: ${{ secrets.CHACHACHA_VM_PASSWORD }}
-          script: bash /home/ci/.github/workflows/chachacha.sh
+          script: bash /home/ci/scripts/parachain/chachacha.sh
           username: ci
