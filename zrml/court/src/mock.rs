@@ -80,7 +80,7 @@ impl pallet_balances::Config for Runtime {
     type ExistentialDeposit = ();
     type MaxLocks = ();
     type MaxReserves = MaxReserves;
-    type ReserveIdentifier = [u8; 4];
+    type ReserveIdentifier = [u8; 8];
     type WeightInfo = ();
 }
 
