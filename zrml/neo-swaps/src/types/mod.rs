@@ -16,7 +16,9 @@
 // along with Zeitgeist. If not, see <https://www.gnu.org/licenses/>.
 
 mod fee_distribution;
+mod max_assets;
 mod pool;
 
 pub(crate) use fee_distribution::*;
+pub(crate) use max_assets::*;
 pub(crate) use pool::*;
